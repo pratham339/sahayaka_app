@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Sahayak</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <main class="content-container">
+    <header class="dashboard-header">
+      <h1>Welcome, Admin 👋</h1>
+      <p>Manage your school data easily below.</p>
+    </header>
+
+    <section class="admin-section">
+      <h2>Core Actions</h2>
+      <div class="button-grid">
+        <button onclick="window.location.href='admin-add-teacher.html'" class="btn">➕ Add Teacher</button>
+        <button onclick="window.location.href='admin-upload-students.html'" class="btn">📂 Upload Student Data</button>
+        <button onclick="window.location.href='admin-view-students.html'" class="btn">👩‍🎓 View Students</button>
+        <button class="btn">🗓️ Attendance Records</button>
+        <button onclick="window.location.href='admin-view-teachers.html'" class="btn">👨‍🏫 View All Teachers</button>
+        <button
+  onclick="window.location.href='admin-assign-teacher.html'"
+  class="btn"
+>
+  🧑‍🏫 Assign Teacher
+</button>
+
+
+        <!-- <button class="btn">🧾 Generate Reports</button> -->
+      </div>
+    </section>
+  </main>
+
+  <script src="../scripts/auth-check.js"></script>
+  <script src="../scripts/navbar-admin.js"></script>
+</body>
+</html>

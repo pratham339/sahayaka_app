@@ -1,0 +1,14 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sahayak Frontend - Deployed on Vercel",
+  "dependencies": {
+    "jspdf": "^3.0.3"
+  },
+  "scripts": {
+    "start": "echo 'Frontend is static files. Use a local server to test.'",
+    "build": "echo 'Frontend is static files, no build step required'",
+    "dev": "python -m http.server 3001 2>/dev/null || npx http-server -p 3001"
+  }
+}
